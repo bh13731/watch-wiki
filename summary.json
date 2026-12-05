@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:15 UTC",
+ "updated": "2026-12-05 07:15 UTC",
  "watches": {
   "daytona-panda": {
    "live": 101,
@@ -8,10 +8,10 @@
    "new": 25
   },
   "radical-sr3": {
-   "live": 31,
+   "live": 32,
    "unverified": 0,
    "gone": 2,
-   "new": 1
+   "new": 2
   },
   "ginetta-gta": {
    "live": 5,
@@ -23,13 +23,13 @@
    "live": 78,
    "unverified": 1,
    "gone": 14,
-   "new": 17
+   "new": 13
   },
   "cayman-gt4rs-cs": {
-   "live": 56,
+   "live": 57,
    "unverified": 2,
    "gone": 11,
-   "new": 5
+   "new": 6
   },
   "gt3rs-manthey": {
    "live": 9,
@@ -38,8 +38,8 @@
    "new": 0
   },
   "ferrari-296": {
-   "live": 10,
-   "unverified": 5,
+   "live": 9,
+   "unverified": 6,
    "gone": 14,
    "new": 1
   },
