@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 19:15 UTC",
+ "updated": "2026-12-11 07:15 UTC",
  "watches": {
   "daytona-panda": {
    "live": 115,
@@ -17,19 +17,19 @@
    "live": 5,
    "unverified": 1,
    "gone": 1,
-   "new": 1
+   "new": 0
   },
   "race-seats": {
    "live": 89,
    "unverified": 1,
    "gone": 15,
-   "new": 17
+   "new": 12
   },
   "cayman-gt4rs-cs": {
    "live": 55,
    "unverified": 3,
    "gone": 14,
-   "new": 4
+   "new": 3
   },
   "gt3rs-manthey": {
    "live": 12,
@@ -38,10 +38,10 @@
    "new": 3
   },
   "ferrari-296": {
-   "live": 12,
+   "live": 13,
    "unverified": 6,
    "gone": 15,
-   "new": 4
+   "new": 5
   },
   "ferrari-f40": {
    "live": 20,
