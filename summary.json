@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 07:15 UTC",
+ "updated": "2026-12-12 08:07 UTC",
  "watches": {
   "daytona-panda": {
    "live": 115,
@@ -21,9 +21,9 @@
   },
   "race-seats": {
    "live": 91,
-   "unverified": 1,
+   "unverified": 3,
    "gone": 16,
-   "new": 15
+   "new": 17
   },
   "cayman-gt4rs-cs": {
    "live": 57,
