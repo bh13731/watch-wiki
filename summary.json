@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:15 UTC",
+ "updated": "2026-12-29 07:15 UTC",
  "watches": {
   "daytona-panda": {
    "live": 131,
@@ -8,10 +8,10 @@
    "new": 29
   },
   "radical-sr3": {
-   "live": 48,
+   "live": 51,
    "unverified": 2,
    "gone": 3,
-   "new": 19
+   "new": 22
   },
   "ginetta-gta": {
    "live": 5,
@@ -23,7 +23,7 @@
    "live": 121,
    "unverified": 4,
    "gone": 23,
-   "new": 24
+   "new": 23
   },
   "cayman-gt4rs-cs": {
    "live": 57,
